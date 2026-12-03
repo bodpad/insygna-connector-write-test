@@ -1,0 +1,14 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ok.txt must exist
+        run: |
+          if [ ! -f ok.txt ]; then echo "ERROR: ok.txt is missing - add it to fix this check"; exit 1; fi
+          echo "ok.txt present"
