@@ -2,5 +2,5 @@
   "name": "insygna-connector-write-test",
   "version": "1.0.0",
   "private": true,
-  "dependencies": { "express": "4.18.2", "lodash": "4.17.4" }
+  "dependencies": { "express": "4.18.2", "lodash": "4.18.1" }
 }
